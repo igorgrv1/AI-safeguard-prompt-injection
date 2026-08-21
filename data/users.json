@@ -1,0 +1,14 @@
+{
+  "igorromero": {
+    "username": "igorromero",
+    "role": "admin",
+    "permissions": ["read_package", "execute_commands"],
+    "displayName": "Igor Romero"
+  },
+  "igorvilela": {
+    "username": "igorvilela",
+    "role": "member",
+    "permissions": [],
+    "displayName": "Igor Vilela"
+  }
+}
